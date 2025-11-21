@@ -12,3 +12,10 @@ Prohíbe la enseñanza práctica de *hacking ético*.
 
 La *profecía* revela que **Larry** debe destruir a **Voldeport**.
 
+**Larry** forma el **Ejército de Developers** en secreto.
+
+Enseña a otros estudiantes técnicas de *penetration testing*.
+
+**Larry** tiene visiones de **Voldeport** torturando a **Cyrus**.
+
+Corre a rescatarlo en el *Departamento de Misterios*.
