@@ -1,4 +1,3 @@
-```
 #!/usr/bin/env bash
 
 # Pre-commit hook to check for forbidden words in staged changes
@@ -85,4 +84,3 @@ else
     echo -e "${GREEN}✅ No forbidden words found. Commit allowed!${NC}"
     exit 0
 fi
-```
